@@ -2,7 +2,7 @@
 
 Salary transparency for Iceland, in the spirit of levels.fyi but built only from public data. Icelandic companies file annual reports that state total wage costs and average headcount, so dividing one by the other gives an average salary per company. Launatrausti collects those reports and adds national occupation statistics, union wage tables and salary surveys. It ranks employers, estimates salaries for job listings and shows what a target salary means after tax.
 
-**Status:** working prototype; the UI is in Icelandic. Figures are directional. See [Limitations](#limitations).
+**Status:** prototype built March–April 2026 and no longer developed; the UI is in Icelandic. Figures are directional. See [Limitations](#limitations).
 
 ![Company page: average monthly salary from the 2023 annual report, compared with the industry and the national average](docs/screenshots/company.png)
 
